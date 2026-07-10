@@ -1,16 +1,29 @@
-# React + Vite
+# React Roguelike
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A turn-based dungeon crawler built with React and useReducer.
 
-Currently, two official plugins are available:
+## Features
+- Procedurally generated dungeons with rooms and corridors
+- Turn-based movement and combat
+- Enemy chase AI
+- Fog of war (visibility radius)
+- Floor progression across 5 floors
+- Scaling enemy count per floor
+- Score tracking
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech
+- React
+- useReducer for game state management
+- CSS Grid for rendering
 
-## React Compiler
+## How to Play
+- Arrow keys to move
+- Bump into enemies to attack
+- Kill all enemies to reveal the stairs (▼)
+- Reach floor 5 and descend to win
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run Locally
+```bash
+npm install
+npm run dev
+```
